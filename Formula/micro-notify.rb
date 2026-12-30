@@ -2,8 +2,8 @@
 
 # micro-notify — Homebrew Python virtualenv formula (design section 5).
 #
-# This file is a TEMPLATE: scripts/release.py fills 0.1.0, https://github.com/pom11/micro-notify/releases/download/v0.1.0/micro_notify-0.1.0.tar.gz and
-# 7e656d76fa1b5936cede8a96349012b7cc685e08054238ccc2dc49d18e80867a from the release tarball it hashed and writes the result to
+# This file is a TEMPLATE: scripts/release.py fills 0.2.0, https://github.com/pom11/micro-notify/releases/download/v0.2.0/micro_notify-0.2.0.tar.gz and
+# b4c757adb5d13eeaaa0ff0ab7444f6152187caec52b3f5dc12b9efbe97267aee from the release tarball it hashed and writes the result to
 # <tap>/Formula/micro-notify.rb. The placeholder-free text is already valid
 # Ruby (`ruby -c` passes with the placeholders substituted) so the template in
 # git is the same structure that ships.
@@ -15,9 +15,9 @@ class MicroNotify < Formula
 
   desc "CLI for agents and scripts: Microsoft 365 mail via Graph, Teams via Workflows webhooks"
   homepage "https://github.com/pom11/micro-notify"
-  url "https://github.com/pom11/micro-notify/releases/download/v0.1.0/micro_notify-0.1.0.tar.gz"
-  version "0.1.0"
-  sha256 "7e656d76fa1b5936cede8a96349012b7cc685e08054238ccc2dc49d18e80867a"
+  url "https://github.com/pom11/micro-notify/releases/download/v0.2.0/micro_notify-0.2.0.tar.gz"
+  version "0.2.0"
+  sha256 "b4c757adb5d13eeaaa0ff0ab7444f6152187caec52b3f5dc12b9efbe97267aee"
   license "MIT"
 
   livecheck do
@@ -116,7 +116,7 @@ class MicroNotify < Formula
   allow_network_access! :build
 
   def install
-    # The sdist extracts to micro_notify-0.1.0/, so `buildpath` is the
+    # The sdist extracts to micro_notify-0.2.0/, so `buildpath` is the
     # project root (pyproject.toml + src/).
     odie "expected the release tarball to carry pyproject.toml at its root" unless (buildpath/"pyproject.toml").exist?
 
